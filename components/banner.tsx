@@ -70,7 +70,7 @@ function Banners() {
             <div className="h-6 w-px bg-white/20 mx-4" />
 
             <SignedOut>
-              <SignInButton mode="modal" asChild>
+              <SignInButton mode="modal">
                 <button className="bg-white/10 hover:bg-white/20 px-6 py-2 rounded-full flex items-center space-x-2 transition-all">
                   <User className="h-5 w-5" />
                   <span>Sign In</span>
@@ -124,7 +124,7 @@ function Banners() {
 
                 <SignedOut>
                   <DropdownMenuItem asChild>
-                    <SignInButton mode="modal" asChild>
+                    <SignInButton mode="modal">
                       <button className="w-full py-3 px-6 flex items-center space-x-3 focus:bg-indigo-50">
                         <User className="h-5 w-5 text-gray-600" />
                         <span>Sign In</span>
