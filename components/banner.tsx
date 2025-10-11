@@ -110,14 +110,13 @@ function Banners() {
                   </Link>
                 </DropdownMenuItem>
                 <div className="border-t my-2"></div>
-                <SignedOut>
-                  <DropdownMenuItem className="py-3 px-6 focus:bg-indigo-50">
-                    <SignInButton className="w-full">
-                      <button className="flex items-center space-x-3 w-full">
-                        <User className="h-5 w-5 text-gray-600" />
-                        <span>Sign In</span>
-                      </button>
-                    </SignInButton>
+                <SignInButton>
+  <button className="w-full flex items-center space-x-3">
+    <User className="h-5 w-5 text-gray-600" />
+    <span>Sign In</span>
+  </button>
+</SignInButton>
+
                   </DropdownMenuItem>
                 </SignedOut>
                 <SignedIn>
