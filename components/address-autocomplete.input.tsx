@@ -5,11 +5,13 @@ import { Input } from "./ui/input";
 type AddressAutoCompleteInputProps = {
   onAddressSelect: (address: string, gpscoords: LatLng) => void;
   selectedAddress?: string;
+  className?: string; // <-- Add this line
 };
 
 function AddressAutoCompleteInput({
   onAddressSelect,
   selectedAddress,
+  className, // <-- Destructure here
 }: AddressAutoCompleteInputProps) {
   const placesAutoCompleteRef = useRef<HTMLInputElement>(null);
   const [suggestions, setSuggestions] = useState<any[]>([]);
@@ -53,6 +55,7 @@ function AddressAutoCompleteInput({
         ref={placesAutoCompleteRef}
         defaultValue={selectedAddress}
         onChange={handleInputChange}
+        className={className} // <-- Pass className here
       />
       {suggestions.length > 0 && (
         <ul className="absolute bg-white border shadow mt-1 w-full z-10">
