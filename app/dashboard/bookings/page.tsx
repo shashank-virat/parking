@@ -1,6 +1,9 @@
 import { Separator } from '@/components/ui/separator'
+import dynamic from 'next/dynamic'
 import React from 'react'
-import BookingList from './bookings-list'
+
+// Dynamically import BookingList with no SSR to prevent errors
+const BookingList = dynamic(() => import('./bookings-list'), { ssr: false })
 
 function BookingsPage() {
   return (
